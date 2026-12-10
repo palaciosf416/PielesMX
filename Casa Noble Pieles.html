@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Casa Noble Pieles</title>
+<meta name="claude:search" content="Página web de muestra para un negocio que vende pieles y cuero. Incluye una piel que cambia de color, catálogo, usos y un formulario de cotización por WhatsApp. Diseño en tonos café, gris claro y latón.">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#ecebe7;--card:#fbfaf8;--ink:#241812;--soft:#665a52;--brass:#c79a4b;--dark:#241510;--light:#f6efe6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#17110e;--card:#241b16;--ink:#f1e9e1;--soft:#b9aca2}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#17110e;--card:#241b16;--ink:#f1e9e1;--soft:#b9aca2}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.1}
+h2{font-size:clamp(1.8rem,4vw,2.8rem);margin-bottom:28px}
+.w{max-width:1100px;margin:auto;padding:0 22px}
+header{background:var(--dark);color:var(--light)}
+nav{display:flex;flex-wrap:wrap;gap:12px 28px;padding-top:22px;padding-bottom:22px;align-items:center}
+nav b{font:1.35rem "Young Serif",Georgia,serif;margin-right:auto}
+nav a{color:inherit;text-decoration:none}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:40px;align-items:center;padding-top:36px;padding-bottom:70px}
+h1{font-size:clamp(2.6rem,6vw,4.4rem);margin-bottom:20px}
+.btn{display:inline-block;background:var(--brass);color:#241510;padding:14px 26px;border:0;border-radius:4px;font:600 1rem Figtree,sans-serif;text-decoration:none;cursor:pointer;margin-top:24px}
+.leather{background-color:var(--c,#8a4b27);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='f'%3E%3CfeTurbulence baseFrequency='.09' numOctaves='4' stitchTiles='stitch'/%3E%3CfeDiffuseLighting surfaceScale='2' lighting-color='white'%3E%3CfeDistantLight azimuth='45' elevation='55'/%3E%3C/feDiffuseLighting%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23f)'/%3E%3C/svg%3E");background-blend-mode:multiply;transition:background-color .5s}
+.hide{aspect-ratio:1/1.05;width:100%;max-width:460px;margin:auto;clip-path:polygon(8% 4%,24% 12%,40% 6%,50% 0,60% 6%,76% 12%,93% 3%,98% 17%,85% 29%,88% 49%,86% 67%,99% 83%,90% 97%,74% 87%,59% 91%,50% 99%,41% 91%,26% 87%,9% 98%,2% 82%,14% 67%,12% 49%,15% 29%,1% 17%)}
+.sw{display:flex;gap:14px;justify-content:center;margin-top:20px}
+.sw button{width:38px;height:38px;border-radius:50%;border:2px solid #f6efe655;cursor:pointer}
+.sw button[aria-pressed="true"]{outline:3px solid var(--brass);outline-offset:3px}
+#name{text-align:center;margin-top:10px}
+section{padding-top:70px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+article{background:var(--card);border-radius:8px;overflow:hidden}
+article .leather{height:170px}
+article div:last-child{padding:20px}
+h3{font-size:1.35rem;margin-bottom:6px}
+p.s,article p{color:var(--soft)}
+form{display:grid;gap:12px;max-width:520px}
+input,select,textarea{font:inherit;padding:12px;border-radius:4px;border:1px solid #8887;background:var(--card);color:var(--ink);width:100%}
+form .btn{margin:0}
+.links{display:flex;flex-wrap:wrap;gap:12px}
+footer{margin-top:80px;background:var(--dark);color:var(--light);padding:32px 0}
+a:focus-visible,button:focus-visible{outline:3px solid var(--brass)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+<nav class="w"><b>Casa Noble Pieles</b><a href="#catalogo">Catálogo</a><a href="#porque">Por qué nosotros</a><a href="#cotizar">Cotizar</a><a href="#visitanos">Visítenos</a></nav>
+<div class="w hero">
+<div><h1>Pieles que se notan al primer tacto</h1>
+<p>Cuero seleccionado para calzado, marroquinería, tapicería y talabartería. Por pieza o por volumen.</p>
+<a class="btn" href="#cotizar">Pedir cotización</a></div>
+<div><div class="leather hide" id="hide" role="img" aria-label="Muestra de piel"></div>
+<div class="sw" id="sw"></div><p id="name" aria-live="polite">Color miel</p></div>
+</div>
+</header>
+<main class="w">
+<section id="catalogo"><h2>Nuestro catálogo</h2>
+<div class="grid">
+<article><div class="leather" style="--c:#7a3f20"></div><div><h3>Vacuno flor entera</h3><p>Resistente y con grano natural. Ideal para cinturones, bolsas y monturas.</p></div></article>
+<article><div class="leather" style="--c:#2d2a29"></div><div><h3>Napa para tapicería</h3><p>Suave y flexible, para salas, sillas e interiores de auto.</p></div></article>
+<article><div class="leather" style="--c:#b98a5e"></div><div><h3>Cabra y borrego</h3><p>Ligeras y finas, para forros, guantes y prendas.</p></div></article>
+</div></section>
+<section id="porque"><h2>Por qué comprar con nosotros</h2>
+<div class="grid">
+<div><h3>Revisada pieza por pieza</h3><p class="s">Verificamos grosor, color y acabado antes de entregar.</p></div>
+<div><h3>Muestras antes de comprar</h3><p class="s">Toque y compare la piel antes de hacer un pedido grande.</p></div>
+<div><h3>Envíos a todo México</h3><p class="s">Empaque enrollado y protegido, con número de guía.</p></div>
+</div></section>
+<section id="cotizar"><h2>Cotice su pedido</h2>
+<form id="f">
+<input id="n" required placeholder="Su nombre" aria-label="Su nombre">
+<select id="t" aria-label="Tipo de piel"><option>Vacuno flor entera</option><option>Napa para tapicería</option><option>Cabra y borrego</option></select>
+<textarea id="m" rows="3" placeholder="Cantidad, color y uso" aria-label="Cantidad, color y uso"></textarea>
+<button class="btn">Enviar por WhatsApp</button>
+</form></section>
+<section id="visitanos"><h2>Visítenos y síganos</h2>
+<p class="s">Dirección de ejemplo: Calle Ejemplo 123, Col. Centro, Ciudad de México.</p>
+<div class="links">
+<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Centro+Ciudad+de+Mexico" target="_blank" rel="noopener">📍 Ver en Google Maps</a>
+<a class="btn" style="background:#1877f2;color:#fff" href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+<a class="btn" style="background:#c13584;color:#fff" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+<a class="btn" style="background:#000;color:#fff" href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+<a class="btn" style="background:#128c4a;color:#fff" href="https://wa.me/520000000000" target="_blank" rel="noopener">WhatsApp</a>
+</div></section>
+</main>
+<footer><div class="w">Casa Noble Pieles. Página de muestra: nombre, textos y teléfono son de ejemplo.</div></footer>
+<script>
+const colors=[["miel","#8a4b27"],["negro","#2d2a29"],["vino","#6e2330"],["arena","#bd946a"],["olivo","#5b5a33"]];
+const sw=document.getElementById("sw");
+colors.forEach(([n,c],i)=>{const b=document.createElement("button");b.style.background=c;b.setAttribute("aria-label","Color "+n);b.setAttribute("aria-pressed",i===0);b.onclick=()=>{document.getElementById("hide").style.setProperty("--c",c);document.getElementById("name").textContent="Color "+n;[...sw.children].forEach(x=>x.setAttribute("aria-pressed",x===b))};sw.append(b)});
+document.getElementById("f").onsubmit=e=>{e.preventDefault();const v=id=>document.getElementById(id).value;window.open("https://wa.me/520000000000?text="+encodeURIComponent(`Hola, soy ${v("n")}. Quiero cotizar: ${v("t")}. ${v("m")}`),"_blank")};
+</script>
+</body>
+</html>
